@@ -17,7 +17,8 @@ is still sitting on **draft PR #21** (`claude/ci-security-scanning`), all checks
 
 ## Do these first, in order
 
-1. **Merge PR #21.** It is the only thing blocking everything else. Draft, `MERGEABLE`, all 8
+1. **DONE 2027-01-01: PR #21 is merged on Nadim's order, without the Codex review.** Go to step 2. Original note:
+   **Merge PR #21.** It is the only thing blocking everything else. Draft, `MERGEABLE`, all 8
    checks green. Codex fresh-eyes review is still un-done — waive it or run it, Nadim's call; the
    three open judgement calls are at the bottom of the 2026-08-09 entry ("For Codex / open").
    From the CLI (bypasses the GitHub web 2FA checkpoint):
@@ -102,6 +103,15 @@ Approvals are off on purpose (GitHub won't let Nadim approve his own PR, so requ
 block the only person who merges). Turn either on if the workflow changes.
 
 ---
+
+## 2027-01-01 - Claude - README for visitors, Werkzeug 3.1.9 (PR #25)
+
+- `README.md`: new introduction for first-time visitors, with screenshots made from synthetic data
+  (`docs/images/`). The detailed sections below it are unchanged.
+- `constraints.txt`: Werkzeug 3.1.8 -> 3.1.9. The `security` job failed on PYSEC-2026-4312: on Windows,
+  `safe_join` accepts device names such as `NUL:`, and reading one hangs. `app/ui.py` uses
+  `send_from_directory` and the app runs on Windows, so it was bumped, not ignored.
+- PR #21 was merged on Nadim's order. The Codex review was not run; its open questions still stand.
 
 ## 2026-08-10 - Claude: CodeRabbit App installed; two doc corrections. PR #21 still NOT merged.
 
