@@ -104,6 +104,11 @@ block the only person who merges). Turn either on if the workflow changes.
 
 ---
 
+## 2027-01-01 - Claude - GitHub account renamed
+
+- `cook-with-claude` is now `nadim-abdulmalak`. Updated `README.md`, `COLLAB.md` and `.github/CODEOWNERS`.
+- Older entries here and the frozen `phase1_cdr/` keep the old name on purpose. Repo links redirect.
+
 ## 2027-01-01 - Claude - README for visitors, Werkzeug 3.1.9 (PR #25)
 
 - `README.md`: new introduction for first-time visitors, with screenshots made from synthetic data

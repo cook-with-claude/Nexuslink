@@ -43,7 +43,7 @@ matched literally. A renamed job never reports its old name, so the required
 check stays pending forever and `main` becomes unmergeable. If you rename, add,
 or remove a job in `ci.yml` / `codeql.yml`, update the protection contexts in the
 same change:
-`gh api -X PATCH repos/cook-with-claude/Nexuslink/branches/main/protection/required_status_checks -f 'contexts[]=…'`
+`gh api -X PATCH repos/nadim-abdulmalak/Nexuslink/branches/main/protection/required_status_checks -f 'contexts[]=…'`
 
 ### Where the work currently stands
 The per-branch commit history and current merge status are **not tracked here** —

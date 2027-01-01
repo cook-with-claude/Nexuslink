@@ -1,6 +1,6 @@
 # Nexuslink
 
-[![CI](https://github.com/cook-with-claude/Nexuslink/actions/workflows/ci.yml/badge.svg)](https://github.com/cook-with-claude/Nexuslink/actions/workflows/ci.yml)
+[![CI](https://github.com/nadim-abdulmalak/Nexuslink/actions/workflows/ci.yml/badge.svg)](https://github.com/nadim-abdulmalak/Nexuslink/actions/workflows/ci.yml)
 
 A desktop app that works out someone's likely home, work and frequent areas from call records, and says how far each answer can be trusted.
 
@@ -22,7 +22,7 @@ Call records look harmless, yet they can reveal where someone lives and works. N
 
 ![Contact matcher: three findings, each rated separately](docs/images/matcher.png)
 
-**Built with** Python, Flask, pandas, SQLCipher and plain JavaScript, by [Nadim Abdul Malak](https://github.com/cook-with-claude) and [Khaled](https://github.com/smoky0y), working with two AI coding agents that review each other ([how](COLLAB.md)).
+**Built with** Python, Flask, pandas, SQLCipher and plain JavaScript, by [Nadim Abdul Malak](https://github.com/nadim-abdulmalak) and [Khaled](https://github.com/smoky0y), working with two AI coding agents that review each other ([how](COLLAB.md)).
 
 ---
 
